@@ -1,0 +1,13 @@
+REST API Security & Deployment Handbook
+
+Authentication & Access Control
+All production API endpoints should enforce authentication using short-lived JSON Web Tokens (JWT) or opaque bearer tokens stored securely in memory. Access tokens should expire after 15 to 60 minutes, while refresh tokens should be rotated on every use and stored in HTTP-only, Secure, SameSite=Strict cookies. Role-Based Access Control (RBAC) restricts administrative routes such as deleting documents or updating system configuration to privileged accounts.
+
+Input Validation & File Upload Safety
+File uploads represent a common attack vector for web applications. Always validate allowed file extensions such as PDF and TXT on the server rather than trusting client-side checks. Enforce strict maximum file size limits to prevent disk exhaustion and memory overload. Generate random internal identifiers for stored files instead of using raw user-supplied filenames, preventing path traversal vulnerabilities.
+
+Rate Limiting & Transport Security
+Deploy APIs behind HTTPS with TLS 1.2 or higher enabled to protect data in transit. Apply per-IP and per-user rate limiting to expensive endpoints such as file ingestion and search queries. Standard recommended limits are 10 uploads per minute and 60 query requests per minute per client. Return HTTP 429 Too Many Requests when thresholds are exceeded.
+
+CORS & Error Handling
+Configure Cross-Origin Resource Sharing (CORS) with an explicit allowlist of trusted frontend origins instead of wildcard domains in production. Never expose internal stack traces, secret keys, or filesystem paths in API error responses. Log structured audit events including timestamps, HTTP status codes, request latency, and operation identifiers for incident investigation.

@@ -1,0 +1,102 @@
+[
+  {
+    "chunk_id": "55733b00fc33_c0",
+    "doc_id": "55733b00fc33",
+    "filename": "DOCARG_Sample_Python_Documentation.pdf",
+    "chunk_index": 0,
+    "page_number": 1,
+    "text": "DOCARG sample document - Python fundamentals Page 1 Python Programming Fundamentals Sample documentation for testing DOCARG document upload, retrieval, and source references About this document This sample guide introduces core Python programming concepts. It is designed as a test document for a documentation question-answering application. Upload this PDF to DOCARG, then ask questions whose answers are stated in the document. 1. What is Python? Python is a high-level, general-purpose programming language.",
+    "word_count": 71,
+    "char_count": 511
+  },
+  {
+    "chunk_id": "55733b00fc33_c1",
+    "doc_id": "55733b00fc33",
+    "filename": "DOCARG_Sample_Python_Documentation.pdf",
+    "chunk_index": 1,
+    "page_number": 1,
+    "text": "1. What is Python? Python is a high-level, general-purpose programming language. It is widely used for web development, automation, data analysis, artificial intelligence, and scripting. Python emphasizes readable syntax and uses indentation to define code blocks. Key characteristics Readable syntax that is designed to be easy to understand. A large standard library for common programming tasks. Support for procedural, object-oriented, and functional programming styles. A large ecosystem of third-party packages. 2. Variables and data types A variable is a name that refers to a value.",
+    "word_count": 85,
+    "char_count": 590
+  },
+  {
+    "chunk_id": "55733b00fc33_c2",
+    "doc_id": "55733b00fc33",
+    "filename": "DOCARG_Sample_Python_Documentation.pdf",
+    "chunk_index": 2,
+    "page_number": 1,
+    "text": "A large ecosystem of third-party packages. 2. Variables and data types A variable is a name that refers to a value. Python variables do not require an explicit type declaration. The type is determined at runtime from the value assigned. Common built-in data types include: int: whole numbers, such as 12 or -4. float: numbers with a decimal component, such as 3.14. str: text, such as \"Hello\". bool: Boolean values, either True or False. list: an ordered, mutable collection of items. tuple: an ordered, immutable collection of items. dict: a collection of key-value pairs.",
+    "word_count": 94,
+    "char_count": 573
+  },
+  {
+    "chunk_id": "55733b00fc33_c3",
+    "doc_id": "55733b00fc33",
+    "filename": "DOCARG_Sample_Python_Documentation.pdf",
+    "chunk_index": 3,
+    "page_number": 2,
+    "text": "DOCARG sample document - Python fundamentals Page 2 3. Conditional statements Conditional statements allow a program to choose which instructions to execute. Python uses if, elif, and else keywords to express conditions. Example: score = 82 if score >= 50: print(\"Pass\") else: print(\"Try again\") In this example, the program prints Pass because the score is greater than or equal to 50. 4. Loops Loops repeat a block of code. A for loop iterates over items in a sequence, while a while loop repeats as long as its condition remains true.",
+    "word_count": 90,
+    "char_count": 537
+  },
+  {
+    "chunk_id": "55733b00fc33_c4",
+    "doc_id": "55733b00fc33",
+    "filename": "DOCARG_Sample_Python_Documentation.pdf",
+    "chunk_index": 4,
+    "page_number": 2,
+    "text": "A for loop iterates over items in a sequence, while a while loop repeats as long as its condition remains true. For loop example: for number in [1, 2, 3]: print(number) This loop prints the numbers 1, 2, and 3, each on a separate line. While loop example: count = 1 while count <= 3: print(count) count += 1 The loop stops when count becomes 4 because the condition count less than or equal to 3 is no longer true. 5. Functions A function is a reusable block of code that performs a specific task. In Python, the def keyword defines a function. Functions can accept parameters and return results.",
+    "word_count": 110,
+    "char_count": 596
+  },
+  {
+    "chunk_id": "55733b00fc33_c5",
+    "doc_id": "55733b00fc33",
+    "filename": "DOCARG_Sample_Python_Documentation.pdf",
+    "chunk_index": 5,
+    "page_number": 2,
+    "text": "In Python, the def keyword defines a function. Functions can accept parameters and return results. Example: def add(a, b): return a + b result = add(5, 3) print(result) The function add receives two values and returns their sum. In this example, the output is 8.",
+    "word_count": 45,
+    "char_count": 262
+  },
+  {
+    "chunk_id": "55733b00fc33_c6",
+    "doc_id": "55733b00fc33",
+    "filename": "DOCARG_Sample_Python_Documentation.pdf",
+    "chunk_index": 6,
+    "page_number": 3,
+    "text": "DOCARG sample document - Python fundamentals Page 3 6. Lists and dictionaries A list stores multiple items in a specific order. Lists can be changed after creation. Items are accessed by index, starting at index zero. Example: fruits = [\"apple\", \"banana\", \"mango\"] print(fruits[0]) fruits.append(\"orange\") The first print statement displays apple. The append method adds orange to the end of the list. A dictionary stores data as key-value pairs.",
+    "word_count": 68,
+    "char_count": 446
+  },
+  {
+    "chunk_id": "55733b00fc33_c7",
+    "doc_id": "55733b00fc33",
+    "filename": "DOCARG_Sample_Python_Documentation.pdf",
+    "chunk_index": 7,
+    "page_number": 3,
+    "text": "The append method adds orange to the end of the list. A dictionary stores data as key-value pairs. Each key is used to look up its associated value. student = {\"name\": \"Asha\", \"year\": 2} print(student[\"name\"]) This example displays Asha because the value associated with the name key is Asha. 7. Exception handling Exceptions are errors detected while a program is running. Python uses try and except blocks to handle exceptions and help a program respond gracefully instead of stopping unexpectedly.",
+    "word_count": 80,
+    "char_count": 500
+  },
+  {
+    "chunk_id": "55733b00fc33_c8",
+    "doc_id": "55733b00fc33",
+    "filename": "DOCARG_Sample_Python_Documentation.pdf",
+    "chunk_index": 8,
+    "page_number": 3,
+    "text": "Python uses try and except blocks to handle exceptions and help a program respond gracefully instead of stopping unexpectedly. Example: try: number = int(\"abc\") except ValueError: print(\"Please enter a valid number\") The conversion raises a ValueError because abc is not a valid integer representation. The except block handles that error and prints a message. 8. Frequently asked questions Q: What keyword is used to define a function? A: The def keyword. Q: Which Python collection stores key-value pairs? A: A dictionary, written using dict or curly braces.",
+    "word_count": 87,
+    "char_count": 560
+  },
+  {
+    "chunk_id": "55733b00fc33_c9",
+    "doc_id": "55733b00fc33",
+    "filename": "DOCARG_Sample_Python_Documentation.pdf",
+    "chunk_index": 9,
+    "page_number": 3,
+    "text": "Q: Which Python collection stores key-value pairs? A: A dictionary, written using dict or curly braces. Q: What is the purpose of a try-except block? A: It handles exceptions that occur while a program is running. Q: What is the index of the first item in a Python list? A: Zero. End of sample documentation Use this PDF to test document upload, text extraction, TF-IDF retrieval, context-based answers, and source-page attribution in DOCARG.",
+    "word_count": 73,
+    "char_count": 442
+  }
+]

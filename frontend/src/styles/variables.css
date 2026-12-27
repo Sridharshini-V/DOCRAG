@@ -1,0 +1,51 @@
+:root {
+  /* Core surfaces */
+  --bg-app: #090b10;
+  --bg-sidebar: #0e1118;
+  --bg-panel: #11151e;
+  --bg-surface: #161b26;
+  --bg-surface-hover: #1d2433;
+  --bg-surface-active: #222a3c;
+  --bg-input: #0d1017;
+
+  /* Borders */
+  --border-subtle: rgba(148, 163, 184, 0.12);
+  --border-default: rgba(148, 163, 184, 0.2);
+  --border-strong: rgba(148, 163, 184, 0.34);
+
+  /* Typography */
+  --text-primary: #f1f5f9;
+  --text-secondary: #a8b3c7;
+  --text-muted: #6f7c94;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Brand accents */
+  --accent-primary: #6366f1;
+  --accent-primary-hover: #7577f8;
+  --accent-primary-soft: rgba(99, 102, 241, 0.15);
+  --accent-cyan: #22d3ee;
+  --accent-cyan-soft: rgba(34, 211, 238, 0.13);
+
+  /* Semantic statuses */
+  --success: #34d399;
+  --success-soft: rgba(52, 211, 153, 0.14);
+  --warning: #fbbf24;
+  --warning-soft: rgba(251, 191, 36, 0.14);
+  --danger: #f87171;
+  --danger-soft: rgba(248, 113, 113, 0.14);
+
+  /* Radii & Elevation */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.28);
+  --shadow-lg: 0 18px 48px rgba(0, 0, 0, 0.55);
+
+  /* Layout dimensions */
+  --sidebar-width: 296px;
+  --refs-width: 368px;
+  --topbar-height: 60px;
+}

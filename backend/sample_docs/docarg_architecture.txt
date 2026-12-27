@@ -1,0 +1,18 @@
+DOCARG Architecture & Pipeline Guide
+
+Overview
+DOCARG stands for Documentation-Oriented Augmentation & Retrieval Generation. It is a lightweight Retrieval-Augmented Generation (RAG) system designed to answer questions strictly from uploaded PDF and TXT documentation without relying on heavy NLP frameworks like NLTK or spaCy.
+
+Core Pipeline Steps
+1. Document Upload: Users upload PDF or TXT files through the React dashboard to the FastAPI backend. The maximum default upload size is 20 MB per file.
+2. Text Extraction: TXT files are decoded using UTF-8 with graceful Latin-1 and CP1252 fallbacks. PDF files are extracted page by page using pypdf while recording exact page numbers for citation tracking.
+3. Custom NLP Preprocessing: Raw text is cleaned to fix hyphenated line breaks and irregular whitespace. The custom NLP module splits paragraphs into sentences while protecting abbreviations such as e.g., i.e., and Dr. Tokens are normalized with stopword removal and a lightweight rule-based suffix stemmer.
+4. Sentence-Aware Chunking: Extracted pages are divided into overlapping chunks with a default chunk size of 600 characters and 120 characters of overlap. Overlap ensures important facts spanning chunk boundaries are preserved during retrieval.
+5. TF-IDF Retrieval: All chunks are indexed into a scikit-learn TfidfVectorizer using unigrams and bigrams, sublinear term frequency scaling, smooth IDF weighting, and L2 normalization. User queries are transformed into the same vector space and ranked by cosine similarity.
+6. Grounded Answer Generation: DOCARG selects the highest-scoring sentences using IDF-weighted query recall, phrase bigram bonuses, and question intent cues. Near-duplicate sentences from overlapping chunks are removed using Jaccard similarity filtering. Each generated statement includes an inline numeric citation referencing its exact source document and page number.
+
+Hallucination Prevention & Abstention
+DOCARG is explicitly built to avoid unsupported answers. When the TF-IDF cosine similarity score falls below the minimum similarity threshold of 0.12, or when a multi-term question lacks sufficient lexical overlap with retrieved passages, the RAG engine abstains from answering. Instead of inventing facts, it informs the user that the uploaded documents do not provide strong enough evidence.
+
+Performance & Persistence
+Uploaded files are stored on disk under backend/data/uploads, while document metadata and generated chunks are persisted atomically as JSON files under backend/data/index. Whenever a document is uploaded or deleted, the in-memory TF-IDF matrix is rebuilt automatically so search results always reflect the live document library.
